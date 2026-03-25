@@ -1,0 +1,48 @@
+
+/* Tablet 768px */
+@media (min-width: 768px) {
+    
+    .contenedor-flex-productos {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .caja-hamburguesa {
+        width: 40%;
+    }
+
+    .titulo-nosotros {
+        font-size: 2.5rem;
+    }
+
+    .layout-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr;
+        gap: 20px;
+        align-items: center;
+    }
+}
+
+/* Computador 1024px */
+@media (min-width: 1024px) {
+
+    .layout-grid {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .caja-hamburguesa {
+        width: 30%;
+    }
+
+    .barra-lateral {
+        display: block;
+        border-left: 2px solid rgba(255, 255, 255, 0.2);
+        padding-left: 20px;
+    }
+}

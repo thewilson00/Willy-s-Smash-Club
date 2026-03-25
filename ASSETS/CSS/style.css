@@ -1,0 +1,74 @@
+body nav{
+    background-color: #3b607e;
+}
+
+body {
+    background-color: #21394c;
+    color: white;
+    margin: 0;
+}
+
+.caja-hamburguesa {
+    border: 1px solid white;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    width: 90%;
+}
+
+.caja-hamburguesa img {
+    width: 100%;
+    max-width: 200px;
+}
+
+.barra-lateral {
+    text-align: center;
+}
+
+.contenido {
+    text-align: center;
+}
+
+.layout-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.contenedor-flex-productos {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+}
+
+.contenedor-subir {
+    text-align: center;
+}
+.boton-subir {
+    background-color: #21394c;
+    color: white;
+    border-color: white;
+    border-radius: 50%;
+}
+
+.contenedor-nosotros {
+    text-align: center;
+    padding: 20px;
+}
+
+
+#btnSubir {
+position: fixed;
+right: 16px;
+bottom: 16px;
+padding: 10px 14px;
+}
+
+.pie-pagina {
+    background-color: #3b607e;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+
+}
